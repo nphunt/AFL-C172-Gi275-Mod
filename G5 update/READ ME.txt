@@ -1,0 +1,4 @@
+For the G5 mod by Eric Xu, so that G5s and GI 275s make room for each other.
+Copy g5_panel.lua into plugins\xlua\scripts\G5 and keep a copy of the old file.
+Changed from the original: two datarefs added, laminar/g5/places and laminar/g5/sync_active.
+License: see LICENSE (X-Plane Add-on License 1.0, copyright (c) 2026 Laminar Research).

@@ -1,0 +1,18 @@
+GI 275 FOR THE AIRFOILLABS C172 NG ANALOG (X-Plane 12.4.4+, Windows)
+
+INSTALL
+1. Close X-Plane.
+2. Copy this "plugins" folder into the aircraft's folder (the one with C172_NG_ANALOG.acf).
+   Already have XLua 2.0.1 there, for example from the G5 mod? Then copy only
+   plugins\xlua\scripts\GI275 into your plugins\xlua\scripts folder.
+3. No XLua yet? Get version 2.0.1 from github.com/X-Plane/XLua/releases and put its Windows
+   file at  plugins\xlua\win_x64\xlua.xpl
+4. Load the aircraft and choose  Plugins > Garmin GI 275 > All GI 275.
+
+UPDATE   Copy over the old version. Your panel.ini (positions, options, fuel) is kept.
+         config.ini is replaced: note your own changes first.
+REMOVE   Close X-Plane and delete plugins\xlua\scripts\GI275.
+G5 MOD   To swap G5s and GI 275s from the menu, see the folder "G5 update" in the download.
+
+The manual is plugins\xlua\scripts\GI275\GI275_Manual.pdf
+No Airfoillabs file is changed or included. Licenses: scripts\GI275\LICENSE, xlua\XLua_LICENSE.txt
