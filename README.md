@@ -39,7 +39,7 @@ The pictures are rendered outside X-Plane with made-up flight data.
 3. If you don't have XLua yet, put its Windows file at `plugins\xlua\win_x64\xlua.xpl`.
 4. Load the aircraft and choose **Plugins > Garmin GI 275 > All GI 275**. The units stay hidden until you do.
 
-**With the G5 mod:** also copy `g5_panel.lua` from the `G5 update` folder into `plugins\xlua\scripts\G5`, and keep a copy of the old file.
+**With the [G5 mod](https://github.com/nphunt/AFL-C172-G5-Mod):** also copy `g5_panel.lua` from the `G5 update` folder into `plugins\xlua\scripts\G5`, and keep a copy of the old file.
 
 **Update:** copy the new files over the old ones. Your positions and options are kept, but `config.ini` is replaced.
 
